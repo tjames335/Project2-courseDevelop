@@ -1,0 +1,3 @@
+-- Create users through Supabase Auth. Assign the admin role by verified user ID
+-- using a trusted database administrator. Never provision passwords in SQL.
+-- Use the password recovery flow to change an existing password.

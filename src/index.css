@@ -1,0 +1,168 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --primary: 238 77% 73%;
+  }
+
+  body {
+    @apply bg-slate-50 text-slate-900 antialiased min-h-screen selection:bg-indigo-500 selection:text-white font-sans;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+
+  #root {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Hide scrollbar for Chrome, Safari and Opera */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+/* Hide scrollbar for IE, Edge and Firefox */
+.no-scrollbar {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", "Segoe UI", sans-serif;
+  --color-indigo-50: #edf1ff;
+  --color-indigo-100: #dfe6ff;
+  --color-indigo-500: #5068e8;
+  --color-indigo-600: #3954d8;
+  --color-indigo-700: #2c42b4;
+  --color-slate-900: #172644;
+  --color-slate-500: #56657c;
+  --color-slate-400: #697890;
+}
+
+@layer base {
+  button:enabled { cursor: pointer; }
+  button:disabled { cursor: not-allowed; }
+  :focus-visible { outline: 3px solid #5873ee; outline-offset: 3px; }
+  table { font-variant-numeric: tabular-nums; }
+  body:has(dialog[open]) { overflow: hidden; }
+}
+
+.app-shell { background: #f7f8fc; min-height: 100dvh; }
+.app-shell:has(.welcome) { background: #fffefa; }
+.app-shell:has(.welcome) header { background: #fffefa; }
+.wordmark, .guest-nav, .welcome-actions, .site-footer {
+  display: flex;
+  align-items: center;
+}
+.wordmark { gap: 10px; font-size: 23px; font-weight: 800; letter-spacing: -.055em; }
+.wordmark svg {
+  width: 40px;
+  height: 40px;
+  background: var(--color-indigo-600);
+  color: white;
+  border-radius: 13px;
+  padding: 6px;
+}
+.guest-nav { gap: 12px; }
+.guest-nav button, .welcome-actions button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  padding: 0 20px;
+  min-height: 42px;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 700;
+  transition: background-color .18s, transform .18s;
+}
+.guest-nav button:first-child:hover { color: var(--color-indigo-700); }
+.action-primary { background: var(--color-indigo-600); color: white; }
+.action-primary:hover { background: var(--color-indigo-700); }
+.action-secondary { background: white; border: 1px solid #bbc4d4; }
+.action-secondary:hover { background: var(--color-indigo-50); }
+.welcome, .site-footer { max-width: 80rem; margin-inline: auto; padding-inline: clamp(24px, 4vw, 32px); }
+.welcome { display: flex; flex-direction: column; flex: 1; justify-content: center; }
+.welcome-hero {
+  display: grid;
+  grid-template-columns: 1.04fr 1fr;
+  gap: 2%;
+  align-items: center;
+  padding-block: clamp(38px, 6vh, 90px);
+  flex: 1;
+}
+.welcome h1 { font-size: clamp(38px, 5.6vw, 72px); font-weight: 800; letter-spacing: -.065em; line-height: 1.13; }
+.welcome em { font: italic 1.14em/1.08 Georgia, serif; color: var(--color-indigo-600); letter-spacing: -.055em; position: relative; }
+.welcome em svg { position: absolute; width: 96%; bottom: -14%; left: 1%; }
+.welcome-hero p { max-width: 475px; margin: 38px 0 32px; color: var(--color-slate-500); font-size: clamp(16px, 1.45vw, 19px); line-height: 1.7; }
+.welcome-actions { gap: 14px; }
+.welcome-actions button { padding: 0 26px; min-height: 52px; font-size: 16px; }
+.welcome-actions button:hover { transform: translateY(-2px); }
+.study-art { width: 100%; height: auto; max-width: 570px; justify-self: center; }
+.features { display: grid; grid-template-columns: repeat(3,1fr); padding-block: clamp(32px,5vh,60px); border-top: 1px solid #dfe3eb; }
+.features article { display: flex; gap: 17px; padding-inline: clamp(18px, 2.8vw, 44px); }
+.features article + article { border-left: 1px solid #dfe3eb; }
+.features article:first-child { padding-left: 0; }
+.features article:last-child { padding-right: 0; }
+.features svg { flex: none; width: 50px; height: 50px; padding: 12px; border-radius: 15px; color: #3954d8; background: #e8edff; }
+.features article:nth-child(2) svg { background: #fff1cf; color: #935800; }
+.features article:last-child svg { background: #dff5ed; color: #197360; }
+.features h2 { font-size: 17px; font-weight: 750; letter-spacing: -.025em; }
+.features p { font-size: 14px; line-height: 1.65; margin-top: 6px; color: var(--color-slate-500); }
+.site-footer { width: 100%; justify-content: space-between; color: var(--color-slate-500); padding-block: 22px; font-size: 12px; }
+.site-footer span:first-child { font-weight: 700; }
+.dashboard-banner { background: linear-gradient(115deg, white, var(--color-indigo-50)); }
+.auth-dialog { margin: auto; background: transparent; color: inherit; width: min(448px, 94vw); overflow: visible; }
+.auth-dialog::backdrop { background: #10204080; backdrop-filter: blur(4px); }
+.auth-dialog button { min-height: 40px; }
+.auth-dialog input { font-size: 16px; }
+.auth-dialog form button[type=submit] { min-height: 46px; font-size: 14px; }
+.auth-dialog label { font-size: 13px; text-transform: none; margin-bottom: 6px; }
+@media (max-width: 950px) {
+  .features article { flex-direction: column; gap: 10px; }
+  .welcome-actions button { padding-inline: 17px; font-size: 14px; }
+}
+@media (max-width: 760px) {
+  .welcome-hero { grid-template-columns: 1fr; gap: 24px; text-align: center; padding-block: 44px 28px; }
+  .welcome h1 { font-size: clamp(31px, 10vw, 54px); }
+  .welcome-hero p { margin: 28px auto 24px; font-size: 16px; }
+  .welcome-actions { justify-content: center; gap: 10px; }
+  .welcome-actions button { min-height: 46px; padding-inline: 14px; gap: 8px; }
+  .study-art { max-width: 370px; }
+  .features { grid-template-columns: 1fr; gap: 24px; }
+  .features article { flex-direction: row; padding: 0; gap: 14px; }
+  .features article + article { border: 0; }
+  .wordmark { font-size: 19px; gap: 6px; }
+  .wordmark svg { width: 33px; height: 33px; border-radius: 10px; padding: 4px; }
+  .guest-nav { gap: 2px; }
+  .guest-nav button { padding-inline: 11px; font-size: 13px; }
+  .site-footer { font-size: 11px; }
+}
+@media (max-width: 360px) {
+  .welcome, .site-footer { padding-inline: 14px; }
+  .guest-nav button { padding-inline: 7px; }
+  .wordmark { font-size: 17px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+}

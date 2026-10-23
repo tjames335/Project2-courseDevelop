@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 440" fill="none">
+ <defs>
+  <path id="spark" d="M0-17Q2-2 14 0Q2 2 0 17Q-2 2-14 0Q-2-2 0-17Z"/>
+  <g id="book" stroke="#192845" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round">
+   <path d="M14 9L170-38 373 13 216 71Z" fill="currentColor"/>
+   <path d="M213 68L373 13Q363 32 374 53L213 110Z" fill="#fffaf0"/>
+   <path d="M233 74L363 28M259 76L365 39M225 98L298 72" stroke="#b1a99e" stroke-width="1.5"/>
+   <path d="M374 52L218 106Q206 88 218 67L15 9C-4 5-8 46 9 53L216 114 376 58Z" fill="currentColor"/>
+   <path d="M16 16L203 70" stroke="white" opacity=".5"/>
+   <path d="M10 48L208 106" stroke="#142344" stroke-width="6" opacity=".16"/>
+   <path d="M40 17Q30 34 36 60M49 20Q39 37 45 63M183 58Q173 77 180 101M192 61Q182 79 189 104" stroke="#fff9e8" stroke-width="3.5"/>
+  </g>
+ </defs>
+ <path fill="#eaeefe" d="M78 335C-1 253 91 121 199 92S441 88 497 191C558 308 442 395 308 399S128 387 78 335"/>
+ <ellipse cx="285" cy="369" rx="222" ry="24" fill="#dce2f4"/>
+ <g stroke="#192845" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Paper plane and flight path -->
+  <path d="M28 185C107 190 178 103 128 94S111 181 242 79" stroke-dasharray="6 8" stroke-width="2.4"/>
+  <path d="M211 62L334 18 289 101 261 74 239 91 241 71Z" fill="#fffefa"/>
+  <path d="M241 71L334 18 261 74 239 91Z" fill="#a3b7fa"/>
+  <path d="M239 91L252 65 261 74" fill="#4562e5"/>
+  <!-- Plant -->
+  <path d="M444 245Q383 214 398 168Q443 175 444 245M447 208Q410 142 452 113Q474 149 447 208M446 226Q464 149 522 158Q520 209 446 226" fill="#67bca0"/>
+  <path d="M448 265Q442 210 450 144M447 240Q459 199 500 174M445 252L410 190" stroke-width="2"/>
+  <path d="M401 242L421 329Q455 341 488 327L501 241" fill="#ef835c"/>
+  <path d="M418 264L432 323M432 265L440 317" stroke="#ffd2a8" stroke-width="4"/>
+  <path d="M396 239Q450 248 505 236L503 257Q456 270 398 259Z" fill="#ffa377"/>
+  <!-- Pencil -->
+  <g transform="translate(86 127) rotate(-19)">
+   <rect width="36" height="201" rx="9" fill="#ff9c91"/>
+   <path d="M0 28H36V201L18 241 0 201Z" fill="#ffcd50"/>
+   <path d="M26 37V202L36 201V37" fill="#f29739" stroke="none"/>
+   <path d="M10 36V201M25 36V198" stroke-width="2"/>
+   <path d="M0 201L10 196 18 201 25 196 36 201 18 241Z" fill="#ffdfba"/>
+   <path d="M11 226L18 241 25 226Z" fill="#192845"/>
+   <path d="M-1 19H37V36H-1Z" fill="#e1e6f2"/>
+   <path d="M4 27H22" stroke-width="1.5"/>
+  </g>
+ </g>
+ <use href="#book" x="78" y="289" color="#98d9c2"/>
+ <use href="#book" x="99" y="239" color="#ffbd48"/>
+ <path d="M375 289L400 280 404 327 391 322 379 337Z" fill="#f77868" stroke="#192845" stroke-width="2.8" stroke-linejoin="round"/>
+ <use href="#book" x="77" y="189" color="#5068e8"/>
+ <g stroke="#192845" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M158 154L245 125 336 151 255 181Z" fill="#3147b5" opacity=".35" stroke="none" transform="translate(17 52)"/>
+  <!-- Graduation cap -->
+  <path d="M211 148L210 188Q261 224 318 186L316 143Z" fill="#3449b1"/>
+  <path d="M220 163L220 186Q253 205 286 191" stroke="#728afc"/>
+  <path d="M143 143L258 104 383 136 262 184Z" fill="#1e2e62"/>
+  <path d="M143 138L258 98 383 131 262 177Z" fill="#637df8"/>
+  <path d="M161 138L258 105 320 121" stroke="#aebdff"/>
+  <path d="M261 136L333 156 338 201" stroke-width="7"/>
+  <path d="M261 136L333 156 338 201" stroke="#ffca44" stroke-width="4"/>
+  <ellipse cx="261" cy="135" rx="9" ry="5" fill="#ffce51"/>
+  <path d="M337 195Q327 207 330 230L354 223Q350 204 337 195Z" fill="#ffbe34"/>
+  <circle cx="338" cy="196" r="6" fill="#ffdb75"/>
+  <path d="M338 213L338 226M344 212L348 223" stroke-width="1.6"/>
+  <use href="#spark" transform="translate(66 82) scale(1.25)" fill="#ffcc51"/>
+  <use href="#spark" transform="translate(404 76)" fill="#fc9a79"/>
+  <use href="#spark" transform="translate(504 353) scale(1.1)" fill="#ffcc51"/>
+  <use href="#spark" transform="translate(38 303) scale(.7)" fill="#94a5fe"/>
+  <path d="M364 100L376 83M374 107L394 99M514 221L530 209M519 231L539 228M56 339L37 349M60 349L51 364"/>
+ </g>
+</svg>
